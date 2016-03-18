@@ -50,7 +50,7 @@ The color orange is to show the sensation of innovation, modernity and youth, an
 
 **Slogan**
 
-The slogan of Gubi is to challenge the user to reflex about the complexity that involves parking in any place. 
+Find  your place. 
 
 **Icon**
 
