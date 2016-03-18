@@ -52,10 +52,6 @@ The color orange is to show the sensation of innovation, modernity and youth, an
 
 Find  your place. 
 
-**Icon**
-
-The icon of the application is the first letter of the name Gubi, it’s written with the principal colors of the app, orange and dark grey. 
-
 **Pet**
 
 The pet of Gubi is a shiba. The shiba is a really loyal dog and skilfull that its able to do several task without any stress. Also the shiba is really good at multitasking. 
